@@ -176,6 +176,19 @@
         .btn-primary { background-color: var(--rosa-claro); color: var(--marrom-chocolate); }
         .btn-primary:hover { background-color: var(--branco); transform: translateY(-2px); }
 
+        /* Estilo do Botão do Instagram */
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: var(--branco) !important;
+            gap: 8px;
+            margin-top: 25px;
+            box-shadow: 0 4px 15px rgba(220, 39, 67, 0.2);
+        }
+        .btn-instagram:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(220, 39, 67, 0.35);
+        }
+
         /* --- FEATURES --- */
         .features-bar {
             background-color: var(--branco); padding: 24px;
@@ -285,7 +298,7 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <img src="assets/images/inicial.jpeg" class="profile-avatar" alt="Foto de Perfil JuJu Doçuras">
+                <img src="assets/images/perfil.jpeg" class="profile-avatar" alt="Foto de Perfil JuJu Doçuras">
                 <h1>Bolos e doces feitos com puro afeto.</h1>
                 <p>Monte o seu bolo personalizado ou monte o cento dos seus docinhos favoritos aqui.</p>
                 <a href="#bolos" class="btn btn-primary">Ver Cardápio</a>
@@ -392,7 +405,7 @@
         <h2 class="section-title">Docinhos de Festa</h2>
         <p class="section-subtitle">Monte o seu cento mesclando os sabores que mais ama</p>
         
-        <div style="display:flex; justify-content:center; width:100%;">
+        <div style="display:flex; justify-content:center; width:100%; flex-direction: column; align-items: center;">
             <div class="product-card" style="max-width: 450px;">
                 <img src="assets/images/docihos.jpeg" class="card-img" alt="Docinhos de Festa">
                 <div class="card-body">
@@ -414,6 +427,10 @@
                     <button class="btn-add" onclick="addDocesToCart()">Adicionar Doces</button>
                 </div>
             </div>
+
+            <a href="https://www.instagram.com/jujudocuras2022?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-instagram">
+                <i class="fa-brands fa-instagram" style="font-size: 16px;"></i> Ver Mais Fotos no Instagram
+            </a>
         </div>
     </section>
 
@@ -566,7 +583,7 @@
                 }
             });
             
-            window.open(`https://wa.me/5534999049446?text=${encodeURIComponent(message)}`, '_blank');
+            window.open(`https://wa.me/553498289524?text=${encodeURIComponent(message)}`, '_blank');
         }
     </script>
 </body>
