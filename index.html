@@ -28,8 +28,6 @@
             --transicao: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
             --sombra-premium: 0 10px 30px rgba(90, 56, 37, 0.05);
             --sombra-hover: 0 20px 40px rgba(90, 56, 37, 0.12);
-            
-            /* MUDE A COR DAS FOLHAS AQUI (Ex: #4A6B52 para verde, #D4AF37 para dourado) */
             --cor-folhas: #4A6B52; 
         }
 
@@ -44,7 +42,6 @@
         body {
             font-family: 'Montserrat', sans-serif;
             background-color: var(--creme-fundo);
-            /* O fundo agora puxa dinamicamente a cor da variável --cor-folhas */
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%235a3825' fill-opacity='0.03'%3E%3Cpath d='M10 20c2-3 5-5 8-5 1 2 1 5-1 7-2 2-5 2-7-2zm40 40c2-3 5-5 8-5 1 2 1 5-1 7-2 2-5 2-7-2zM30 10c3 2 5 5 5 8 0 1-3 1-5-1-2-2-2-5 0-7zm40 40c3 2 5 5 5 8 0 1-3 1-5-1-2-2-2-5 0-7z'/%3E%3C/g%3E%3C/svg%3E");
             color: var(--marrom-chocolate);
             line-height: 1.6;
@@ -144,7 +141,7 @@
             min-height: 500px;
             display: flex; align-items: center;
             background: linear-gradient(to right, rgba(90, 56, 37, 0.85), rgba(90, 56, 37, 0.45)), 
-                        url('assets/images/banner-inicio.jpg') no-repeat center center/cover;
+                        url('assets/images/inicial.jpeg') no-repeat center center/cover;
             color: var(--branco);
             margin-top: 80px;
         }
@@ -191,73 +188,24 @@
         .feature-item { font-size: 14px; color: var(--marrom-suave); font-weight: 500; }
         .feature-item i { color: var(--dourado); margin-right: 8px; }
 
-        /* --- MANIFESTO BRASÃO --- */
-        .manifesto-section {
-            padding: 60px 0 20px 0;
-            text-align: center;
-        }
-        .manifesto-quote {
-            font-family: 'Playfair Display', serif;
-            font-size: 26px;
-            font-style: italic;
-            color: var(--marrom-chocolate);
-            margin-bottom: 15px;
-            font-weight: 600;
-        }
-        .manifesto-text {
-            max-width: 800px;
-            margin: 0 auto;
-            font-size: 15px;
-            color: var(--marrom-suave);
-        }
+        /* --- MANIFESTO --- */
+        .manifesto-section { padding: 60px 0 20px 0; text-align: center; }
+        .manifesto-quote { font-family: 'Playfair Display', serif; font-size: 26px; font-style: italic; color: var(--marrom-chocolate); margin-bottom: 15px; font-weight: 600; }
+        .manifesto-text { max-width: 800px; margin: 0 auto; font-size: 15px; color: var(--marrom-suave); }
 
         .leaf-divider {
-            color: var(--cor-folhas);
-            font-size: 14px;
-            margin: 15px auto 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            opacity: 0.6;
+            color: var(--cor-folhas); font-size: 14px; margin: 15px auto 0 auto;
+            display: flex; align-items: center; justify-content: center; gap: 10px; opacity: 0.6;
         }
-        .leaf-divider::before, .leaf-divider::after {
-            content: "";
-            width: 40px;
-            height: 1px;
-            background-color: var(--cor-folhas);
-        }
+        .leaf-divider::before, .leaf-divider::after { content: ""; width: 40px; height: 1px; background-color: var(--cor-folhas); }
 
         /* --- VITRINE DE PRODUTOS --- */
-        .catalog-section { 
-            padding: 40px 0 30px 0; 
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
+        .catalog-section { padding: 40px 0 30px 0; display: flex; flex-direction: column; align-items: center; }
         .section-title { font-size: 32px; text-align: center; margin-bottom: 5px; }
         .section-subtitle { text-align: center; color: var(--marrom-suave); margin-bottom: 40px; font-style: italic; }
         
-        .catalog-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto 40px auto;
-        }
-
-        .product-card {
-            background-color: var(--creme-card);
-            border-radius: 8px; overflow: hidden;
-            box-shadow: var(--sombra-premium);
-            display: flex; flex-direction: column;
-            transition: var(--transicao);
-            border: 1px solid rgba(90, 56, 37, 0.02);
-            width: 100%;
-        }
-
+        .catalog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; width: 100%; max-width: 900px; margin: 0 auto 40px auto; }
+        .product-card { background-color: var(--creme-card); border-radius: 8px; overflow: hidden; box-shadow: var(--sombra-premium); display: flex; flex-direction: column; transition: var(--transicao); border: 1px solid rgba(90, 56, 37, 0.02); width: 100%; }
         .product-card:hover { box-shadow: var(--sombra-hover); }
         .card-img { width: 100%; height: 230px; object-fit: cover; }
         .card-body { padding: 24px; flex-grow: 1; display: flex; flex-direction: column; }
@@ -265,50 +213,12 @@
         .card-price { font-size: 18px; font-weight: 700; color: var(--marrom-suave); margin-bottom: 12px; }
         .card-desc { font-size: 13px; color: var(--marrom-suave); margin-bottom: 15px; flex-grow: 1; }
         
-        /* --- FORMULÁRIOS DE OPÇÕES --- */
-        .customize-box {
-            background: var(--rosa-suave);
-            padding: 12px;
-            border-radius: 6px;
-            margin-bottom: 15px;
-            border: 1px solid rgba(248, 215, 230, 0.6);
-            border-left: 3px solid var(--cor-folhas); /* Borda lateral elegante combinando com as folhas */
-            text-align: left;
-        }
+        .customize-box { background: var(--rosa-suave); padding: 12px; border-radius: 6px; margin-bottom: 15px; border: 1px solid rgba(248, 215, 230, 0.6); border-left: 3px solid var(--cor-folhas); text-align: left; }
+        .customize-box label { display: block; font-size: 11px; font-weight: 600; text-transform: uppercase; margin-bottom: 4px; color: var(--marrom-chocolate); }
+        .customize-box select, .customize-box input[type="text"] { width: 100%; padding: 8px; border: 1px solid var(--rosa-claro); border-radius: 4px; background: var(--branco); font-family: 'Montserrat', sans-serif; font-size: 13px; color: var(--marrom-chocolate); margin-bottom: 10px; outline: none; }
+        .customize-box select:last-child { margin-bottom: 0; }
 
-        .customize-box label {
-            display: block;
-            font-size: 11px;
-            font-weight: 600;
-            text-transform: uppercase;
-            margin-bottom: 4px;
-            color: var(--marrom-chocolate);
-        }
-
-        .customize-box select, .customize-box input[type="text"] {
-            width: 100%;
-            padding: 8px;
-            border: 1px solid var(--rosa-claro);
-            border-radius: 4px;
-            background: var(--branco);
-            font-family: 'Montserrat', sans-serif;
-            font-size: 13px;
-            color: var(--marrom-chocolate);
-            margin-bottom: 10px;
-            outline: none;
-        }
-        
-        .customize-box select:last-child {
-            margin-bottom: 0;
-        }
-
-        .btn-add {
-            background-color: var(--marrom-chocolate); color: var(--branco);
-            border: none; padding: 12px; width: 100%; font-weight: 600;
-            text-transform: uppercase; font-size: 12px; border-radius: 4px;
-            cursor: pointer; transition: var(--transicao);
-        }
-
+        .btn-add { background-color: var(--marrom-chocolate); color: var(--branco); border: none; padding: 12px; width: 100%; font-weight: 600; text-transform: uppercase; font-size: 12px; border-radius: 4px; cursor: pointer; transition: var(--transicao); }
         .btn-add:hover { background-color: var(--marrom-suave); }
 
         /* --- SOBRE & MAPA --- */
@@ -320,68 +230,34 @@
         .map-box { height: 350px; border-radius: 8px; overflow: hidden; box-shadow: var(--sombra-premium); }
 
         /* --- CART PANEL --- */
-        .cart-panel {
-            position: fixed; top: 0; right: -400px;
-            width: 100%; max-width: 400px; height: 100%;
-            background-color: var(--branco); z-index: 1500;
-            box-shadow: -10px 0 40px rgba(0,0,0,0.05);
-            transition: var(--transicao); display: flex; flex-direction: column;
-        }
-
+        .cart-panel { position: fixed; top: 0; right: -400px; width: 100%; max-width: 400px; height: 100%; background-color: var(--branco); z-index: 1500; box-shadow: -10px 0 40px rgba(0,0,0,0.05); transition: var(--transicao); display: flex; flex-direction: column; }
         .cart-panel.active { right: 0; }
         .cart-header { padding: 24px; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; justify-content: space-between; }
         .cart-items { flex-grow: 1; overflow-y: auto; padding: 24px; }
-        .cart-item { 
-            background: var(--creme-fundo);
-            padding: 12px;
-            border-radius: 6px;
-            margin-bottom: 12px; 
-            font-size: 13px;
-            position: relative;
-            text-align: left;
-            border-left: 3px solid var(--marrom-chocolate);
-        }
+        .cart-item { background: var(--creme-fundo); padding: 12px; border-radius: 6px; margin-bottom: 12px; font-size: 13px; position: relative; text-align: left; border-left: 3px solid var(--marrom-chocolate); }
         .cart-item-title { font-weight: 600; margin-bottom: 4px; display: flex; justify-content: space-between; }
         .cart-item-details { font-size: 11px; color: var(--marrom-suave); line-height: 1.4; }
         .btn-remove { color: #ff4d4d; background: none; border: none; cursor: pointer; font-weight: 600; }
         .cart-footer { padding: 24px; background-color: var(--creme-fundo); }
 
-        /* --- FLOATING & FOOTER --- */
-        .whatsapp-float {
-            position: fixed; bottom: 25px; right: 25px;
-            background-color: var(--sucesso); color: var(--branco);
-            width: 56px; height: 56px; border-radius: 50%;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 24px; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
-            z-index: 999; text-decoration: none;
-        }
-
+        .whatsapp-float { position: fixed; bottom: 25px; right: 25px; background-color: var(--sucesso); color: var(--branco); width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); z-index: 999; text-decoration: none; }
         footer { background-color: var(--marrom-chocolate); color: var(--creme-fundo); padding: 40px 0; text-align: center; font-size: 13px; width: 100%; }
 
-        /* --- MEDIA QUERIES (OTIMIZAÇÃO MOBILE EXTREMA) --- */
         @media (max-width: 768px) {
             .nav-menu { display: none; }
             .features-grid { grid-template-columns: 1fr; gap: 10px; }
             .about-grid { grid-template-columns: 1fr; }
             .hero-content { align-items: center; text-align: center; }
-            
             .container { padding: 0 12px; }
-            
-            .catalog-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
-            }
-
+            .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
             .card-img { height: 130px; }
             .card-body { padding: 10px; }
             .card-title { font-size: 15px; margin-bottom: 4px; }
             .card-price { font-size: 13px; margin-bottom: 8px; }
             .card-desc { display: none; }
-            
             .customize-box { padding: 8px; margin-bottom: 10px; }
             .customize-box label { font-size: 9px; margin-bottom: 2px; }
             .customize-box select { padding: 5px; font-size: 11px; margin-bottom: 6px; }
-            
             .btn-add { padding: 8px; font-size: 10px; }
             .section-title { font-size: 24px; }
             .section-subtitle { font-size: 13px; margin-bottom: 20px; }
@@ -409,7 +285,7 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <img src="assets/images/perfil.jpg" class="profile-avatar" alt="Foto de Perfil JuJu Doçuras">
+                <img src="assets/images/inicial.jpeg" class="profile-avatar" alt="Foto de Perfil JuJu Doçuras">
                 <h1>Bolos e doces feitos com puro afeto.</h1>
                 <p>Monte o seu bolo personalizado ou monte o cento dos seus docinhos favoritos aqui.</p>
                 <a href="#bolos" class="btn btn-primary">Ver Cardápio</a>
@@ -430,7 +306,7 @@
     <section class="container manifesto-section">
         <div class="manifesto-quote">"E se a vida se tornar uma barra... que seja de chocolate!" 🍫</div>
         <p class="manifesto-text">
-            Na JuJu Doçuras, acreditamos que todo momento pode ficar mais doce. Por isso, criamos bolos personalizados, bolos no pote, doces gourmet, ovos de colher e diversas delícias artesanais.
+            Na JuJu Doçuras, acreditamos que todo momentinho pode ficar mais doce. Por isso, criamos bolos personalizados, doces gourmet e diversas delícias artesanais.
         </p>
         <div class="leaf-divider"><i class="fa-solid fa-leaf"></i></div>
     </section>
@@ -442,7 +318,7 @@
         <div class="catalog-grid">
             
             <div class="product-card">
-                <img src="assets/images/bolo-andares.jpg" class="card-img" alt="Bolo de Andares">
+                <img src="assets/images/bologrande.jpeg" class="card-img" alt="Bolos de Andares">
                 <div class="card-body">
                     <h3 class="card-title">Bolos de Andares</h3>
                     <p class="card-price">A partir de R$ 90,00</p>
@@ -476,10 +352,10 @@
             </div>
 
             <div class="product-card">
-                <img src="assets/images/bolo-festivo.jpg" class="card-img" alt="Bolos Festivos">
+                <img src="assets/images/bolopequeno.jpeg" class="card-img" alt="Bolos Festivos">
                 <div class="card-body">
                     <h3 class="card-title">Bolos Festivos</h3>
-                    <p class="card-price">A partir de R$ 70,00</p>
+                    <p class="card-price">A partir de R$ 70,00 / kg</p>
                     <p class="card-desc">Perfeitos para aniversários e reuniões familiares. Deliciosos e muito bem decorados.</p>
                     
                     <div class="customize-box">
@@ -518,7 +394,7 @@
         
         <div style="display:flex; justify-content:center; width:100%;">
             <div class="product-card" style="max-width: 450px;">
-                <img src="assets/images/docinhos.jpg" class="card-img" alt="Docinhos de Festa">
+                <img src="assets/images/docihos.jpeg" class="card-img" alt="Docinhos de Festa">
                 <div class="card-body">
                     <h3 class="card-title">Cento de Doces Tradicionais & Gourmet</h3>
                     <p class="card-price">R$ 140,00 <span style="font-size: 12px; font-weight: normal; color: var(--marrom-suave);">(100 un.)</span></p>
@@ -548,12 +424,12 @@
                 <p>Mais do que doces, entregamos sorrisos, afeto e sabor em cada detalhe.</p>
                 <ul class="info-list">
                     <li><i class="fa-solid fa-location-dot"></i> R. Celida Maria Sampaio, 135 - Tocantins, Uberlândia - MG</li>
-                    <li><i class="fa-solid fa-phone"></i> (34) 99904-9446</li>
+                    <li><i class="fa-solid fa-phone"></i> (34) 9828-9524</li>
                     <li><i class="fa-solid fa-clock"></i> Aberto • Fecha às 21:00</li>
                 </ul>
             </div>
             <div class="map-box">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.2059345591297!2d-48.3308967!3d-18.9222567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a445faef310ba9%3A0xe5a3bb406faecb0a!2sR.%20C%C3%A9lida%20Maria%20Sampaio%2C%20135%20-%20Tocantins%2C%20Uberl%C3%A2ndia%20-%20MG%2C%2038415-207!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe src="https://maps.google.com/maps?q=R.%20Celida%20Maria%20Sampaio,%20135%20-%20Tocantins,%20Uberl%C3%A2ndia%20-%20MG&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
             </div>
         </div>
     </section>
@@ -569,7 +445,7 @@
         </div>
     </div>
 
-    <a href="https://wa.me/5534999049446" class="whatsapp-float" target="_blank">
+    <a href="https://wa.me/553498289524" class="whatsapp-float" target="_blank">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
