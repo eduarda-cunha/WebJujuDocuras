@@ -210,9 +210,9 @@
             right: -400px; 
             width: 100%; 
             max-width: 400px; 
-            height: 100dvh; /* Usa a unidade dinâmica de viewport do celular */
+            height: 100dvh;
             background-color: var(--branco); 
-            z-index: 2500; /* Fica acima de tudo */
+            z-index: 2500; 
             box-shadow: -10px 0 40px rgba(0,0,0,0.1); 
             transition: var(--transicao); 
             display: flex; 
@@ -232,7 +232,7 @@
         
         .cart-footer { 
             padding: 24px; 
-            padding-bottom: calc(24px + env(safe-area-inset-bottom)); /* Adiciona margem de segurança para iPhones e celulares modernos */
+            padding-bottom: calc(24px + env(safe-area-inset-bottom)); 
             background-color: var(--creme-fundo); 
             border-top: 1px solid rgba(0,0,0,0.05); 
             flex-shrink: 0; 
@@ -302,9 +302,8 @@
         <div class="container">
             <div class="hero-content">
                 <img src="assets/images/perfil.jpeg" class="profile-avatar" alt="JuJu Doçuras">
-                <h1>Bolos e doces feitos com puro afeto.</h1>
+                <h1>BOLOS E DOCES FEITOS COM PURO AFETO</h1>
                 <p>Produtos 100% personalizados para tornar seus momentos inesquecíveis.</p>
-                <a href="#cardapio" class="btn btn-primary">Ver Cardápio Base</a>
             </div>
         </div>
     </section>
@@ -321,11 +320,11 @@
 
     <section class="custom-info-section">
         <div class="container">
-            <h2 class="section-title">Pedidos Totalmente Personalizados ✨</h2>
+            <h2 class="section-title">Pedidos Totalmente Personalizados</h2>
             <p class="section-subtitle">
                 Aqui na JuJu Doçuras, cada detalhe é pensado exclusivamente para você! Todos os nossos pedidos são confeccionados sob medida, adaptando cores, decorações e temas de acordo com o gosto do cliente e o estilo da sua festa.
             </p>
-            <a href="https://www.instagram.com/jujudocuras2022?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-instagram">
+            <a href="https://www.instagram.com/juju_docuraaas?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="btn btn-instagram">
                 <i class="fa-brands fa-instagram"></i> Acompanhe nosso Instagram
             </a>
         </div>
@@ -334,7 +333,7 @@
     <section class="catalog-section" id="cardapio">
         <div class="container">
             <h2 class="section-title">Valores e Encomendas Base</h2>
-            <p class="section-subtitle">Utilize os itens abaixo para rascunhar o seu orçamento inicial.</p>
+            <p class="section-subtitle">Veja a base do pedido e faça os adicionais e personalizações conosco pelo Whatsapp</p>
             
             <div class="catalog-grid">
                 <div class="product-card">
@@ -379,14 +378,14 @@
 
     <section class="seasonal-section" id="comemorativos">
         <div class="container">
-            <h2 class="section-title">Ideias & Inspirações Temáticas 🗓️</h2>
+            <h2 class="section-title">Ideias & Inspirações Temáticas</h2>
             <p class="section-subtitle">
-                Trabalhamos com opções exclusivas para as principais datas do ano. Clique abaixo para conferir nossa galeria completa de inspirações!
+                Trabalhamos com opções exclusivas para as principais datas do ano. Clique abaixo para conferir nossa galeria de inspirações!
             </p>
             
             <div class="single-card-container">
                 <div class="interactive-card" onclick="toggleModal(true)">
-                    <img src="assets/images/bologrande.jpeg" class="gallery-img" alt="Produtos Sazonais">
+                    <img src="assets/images/bologrande.JPG" class="gallery-img" alt="Produtos Sazonais">
                     <div class="gallery-caption">
                         Produtos Temáticos & Sazonais
                         <span class="card-overlay-hint"><i class="fa-solid fa-images"></i> Clique para ver mais fotos</span>
@@ -404,7 +403,7 @@
             
             <div class="modal-grid">
                 <div class="modal-item">
-                    <img src="assets/images/bologrande.jpeg" class="modal-img" alt="Bolos Temáticos">
+                    <img src="assets/images/bologrande.JPG" class="modal-img" alt="Bolos Temáticos">
                     <div class="modal-caption">Bolos Decorados & Temáticos</div>
                 </div>
                 <div class="modal-item">
@@ -427,17 +426,19 @@
         <div class="container about-grid">
             <div>
                 <h2 class="section-title" style="text-align: left;">Sobre a JuJu Doçuras</h2>
-                <p>Mais do que doces, entregamos afeto e sabor inabalável em cada detalhe.</p>
+                <p>Mais do que doces, entregamos afeto e sabor em cada detalhe.</p>
                 <ul class="info-list">
                     <li><i class="fa-solid fa-location-dot"></i> R. Celida Maria Sampaio, 135 - Tocantins, Uberlândia - MG</li>
                     <li><i class="fa-solid fa-phone"></i> (34) 9828-9524</li>
                     <li><i class="fa-solid fa-clock"></i> Atendimento sob Encomenda</li>
                 </ul>
+            <div class="map-box" style="position: relative; height: 350px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.2404551717395!2d-48.33351472390906!3d-18.898305106518712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a443e2fbcbc789%3A0x5e6befc0c415e30f!2sR.%20Celida%20Maria%20Sampaio%2C%20135%20-%20Tocantins%2C%20Uberl%C3%A2ndia%20-%20MG%2C%2038415-207!5e0!3m2!1spt-BR!2sbr!4v1715600000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+                <a href="https://www.google.com/maps/search/?api=1&query=R.+Celida+Maria+Sampaio,+135+-+Tocantins,+Uberl%C3%A2ndia+-+MG" target="_blank" style="position: absolute; bottom: 15px; right: 15px; background-color: #ffffff; color: #5A3825; padding: 10px 16px; font-size: 12px; font-weight: 600; text-decoration: none; border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 8px; border: 1px solid rgba(90, 56, 37, 0.1); z-index: 10;">
+                    <i class="fa-solid fa-location-arrow" style="color: #7D5B47;"></i> Abrir no Google Maps
+                </a>
             </div>
-            <div class="map-box">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.7972744793085!2d-48.330896799999996!3d-18.896013399999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94a4445b23ea0229%3A0x6eead6eb8e5033c5!2sR.%20C%C3%A9lida%20Maria%20Sampaio%2C%20135%20-%20Tocantins%2C%20Uberl%C3%A2ndia%20-%20MG%2C%2038415-322!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-            </div>
-        </div>
     </section>
 
     <div class="cart-panel" id="cart-panel">
